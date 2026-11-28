@@ -1,0 +1,312 @@
+(footprint "3250HV800-R"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -15.85 -3.22 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a5bef298-1ffa-4daa-a3ee-b914d8ff4925")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Value" "Fuse"
+		(at -13.6 3.22 0)
+		(layer "F.Fab")
+		(uuid "e3f038a8-4734-470f-85d9-2c6203218320")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-3250hv-high-voltage-smd-brick-fuse-data-sheet-elx1439.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9300ab25-94c9-4b84-bf8c-7689221ecd01")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Fuse"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3825dedc-04a2-423c-90ee-7c6707f8f11e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MFN" "Eaton"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5084c2f-3c3c-49fc-b3ba-4a9636d69126")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFP" "3250HV800-R"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e50dc928-c6d5-4e07-9a0c-712f4cc526e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PN" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8d72823e-4b57-4bb6-a92a-0da51615e991")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PL" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c53bff9c-bf81-48c6-807b-422aeee4910b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PC" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dba39929-773d-478b-a941-f99ec04ee8dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PN" "283-3250HV800-RCT-ND"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa642c9d-e85e-46f3-a31d-6dfa26e23dd6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PL" "https://www.digikey.co.uk/short/5j20tw3f"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2059731c-6659-4750-ae5c-30060344fbcd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PC" "3.78"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b8862e9-8fc5-428d-8b75-d38c21d6939e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ASSM" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "630702f3-f21f-4f1e-a478-71cf6c073396")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sourced" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb9921b0-9f2b-499c-968d-08e310dfc13b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "*Fuse*")
+	(sheetname "/")
+	(sheetfile "HVI.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -12.36 -2.515)
+		(end 12.36 -2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "28858d94-4777-4026-ad4b-a08a9a0a0c24")
+	)
+	(fp_line
+		(start -12.36 2.515)
+		(end 12.36 2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94a17bcd-e860-434b-ac22-a2a395eec09d")
+	)
+	(fp_line
+		(start -17.102 -2.875)
+		(end 17.102 -2.875)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ffdbd40d-5244-4800-87e8-6ab94a2c4158")
+	)
+	(fp_line
+		(start -17.102 2.875)
+		(end -17.102 -2.875)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "affd5033-d2a7-4c48-ae79-c01848bf871b")
+	)
+	(fp_line
+		(start -17.102 2.875)
+		(end 17.102 2.875)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ed61ecf-4bcc-4e0d-8aa8-5cb795cd2c80")
+	)
+	(fp_line
+		(start 17.102 2.875)
+		(end 17.102 -2.875)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cc1c789d-960d-4528-aa0b-9c92436bfe9a")
+	)
+	(fp_line
+		(start -16 2.515)
+		(end -16 -2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b3490aa7-c835-48ce-ab70-13804081f765")
+	)
+	(fp_line
+		(start 16 -2.515)
+		(end -16 -2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7806057b-53bd-4ed7-b0ad-5329f5c5a70d")
+	)
+	(fp_line
+		(start 16 2.515)
+		(end -16 2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "40475183-517e-4e72-8b16-3f9581ae0594")
+	)
+	(fp_line
+		(start 16 2.515)
+		(end 16 -2.515)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "585be713-0905-4f9c-9bde-4f1b5aab0163")
+	)
+	(pad "1" smd roundrect
+		(at -14.765001 0)
+		(size 4.17 5.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05995203837)
+		(uuid "2ebe89cf-6753-4112-aec5-56759dfdb205")
+	)
+	(pad "2" smd roundrect
+		(at 14.765001 0)
+		(size 4.17 5.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05995203837)
+		(uuid "c223f8ef-c9c0-4fc5-8a42-3eb977c22e94")
+	)
+	(embedded_fonts no)
+	(model "D:/KiCad/10.0/3dmodels/3250HV800-R.STEP"
+		(offset
+			(xyz 0 -2.625 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

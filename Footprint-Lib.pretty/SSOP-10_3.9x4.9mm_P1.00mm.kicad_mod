@@ -1,0 +1,370 @@
+(footprint "SSOP-10_3.9x4.9mm_P1.00mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "10-Lead SSOP, 3.9 x 4.9mm body, 1.00mm pitch (http://www.st.com/resource/en/datasheet/viper01.pdf)")
+	(tags "SSOP 3.9 4.9 1.00")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9685869e-063f-48de-bf90-579856bf065c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VIPER06XSTR"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "471dd0d7-d9b8-41d0-b030-5b93475f71b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/35/60/89/e4/41/69/4c/ca/DM00048250.pdf/files/DM00048250.pdf/jcr:content/translations/en.DM00048250.pdf"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b919881-ba9a-4fb8-bfa2-534c84bc88a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Energy saving high voltage converter for direct feedback"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f132d60-c648-4434-b800-7231b5074740")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFN" "STMicroelectronics"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e45b0a32-7670-46cb-bf95-98d10bc71693")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFP" "VIPER06XSTR"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d91c206-46b0-4070-970f-bc24a49fc41d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PN" "511-VIPER06XSTR"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48d7abbf-8881-40c8-8f93-807269f16ae3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PL" "https://mou.sr/4cK4g0T"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cd5f0d1-44d8-42ec-b4ad-b3eac21a622f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S1PC" "0.60"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad65d3a7-03f8-41ca-9dda-040d5ddcc994")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PN" "497-13034-1-ND"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "becac27a-503d-4759-9bf9-75305733ae5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PL" "https://www.digikey.co.uk/short/r7bdncrh"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a38d6291-7483-41d9-90e3-2f584de2482b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "S2PC" "0.61"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed975726-68b1-474b-ac45-353a2b0cd570")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "HVI.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.07 2.57)
+		(end 2.07 2.57)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70545e15-c286-49d0-88b7-1ff6be19239d")
+	)
+	(fp_line
+		(start -2.07 -2.57)
+		(end 2.07 -2.57)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27fbf729-e0a4-496a-bbf5-5c7f6a2eeb4d")
+	)
+	(fp_poly
+		(pts
+			(xy -2.4 -2.526919) (xy -2.64 -2.856919) (xy -2.16 -2.856919) (xy -2.4 -2.526919)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e7b8e994-d3f2-45fd-84ee-5a24584d297a")
+	)
+	(fp_line
+		(start 3.35 -2.7)
+		(end 3.35 2.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "73cfb741-5bcb-4995-b5f5-293fcd862361")
+	)
+	(fp_line
+		(start -3.35 2.7)
+		(end 3.35 2.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "120ad528-8aeb-4bbe-bbb1-8eab81e5bc17")
+	)
+	(fp_line
+		(start -3.35 -2.7)
+		(end 3.35 -2.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "453b5d72-7fef-4e4e-b0fa-7cbd5da59180")
+	)
+	(fp_line
+		(start -3.35 -2.7)
+		(end -3.35 2.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a68d43f-c7df-4509-899f-1bafd2a649a9")
+	)
+	(fp_line
+		(start 1.95 2.45)
+		(end -1.95 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a2b4f991-0786-4afb-8e50-9bf306b6366a")
+	)
+	(fp_line
+		(start 1.95 -2.45)
+		(end 1.95 2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d8ab2166-90b0-461d-ba27-fb8bd764b96f")
+	)
+	(fp_line
+		(start -0.95 -2.45)
+		(end 1.95 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3cd780a6-332e-4597-ae5d-58467e530da5")
+	)
+	(fp_line
+		(start -1.95 2.45)
+		(end -1.95 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "32105b50-9f9e-42b8-90c8-3b590f708464")
+	)
+	(fp_line
+		(start -1.95 -1.45)
+		(end -0.95 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "682542ac-7f1c-4e75-9503-a822b1475a82")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3f9a203e-ce54-48df-99d6-3b71b47d6b3b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.55 -2 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cdda44c4-a3af-4071-a6df-99c2047ab5e0")
+	)
+	(pad "2" smd rect
+		(at -2.55 -1 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7bf8624f-d5c2-40bd-8215-64edac3ef609")
+	)
+	(pad "3" smd rect
+		(at -2.55 0 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eb3594cf-c686-45d6-968f-b1b63e4ebb2c")
+	)
+	(pad "4" smd rect
+		(at -2.55 1 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b80e88b-0bcc-47b8-9f0a-2d0dc2171bed")
+	)
+	(pad "5" smd rect
+		(at -2.55 2 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "931285ea-dc84-4700-9c6e-c7e09f8abb0c")
+	)
+	(pad "6" smd rect
+		(at 2.55 2 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b85b4a24-6b5f-450f-8c43-88b934390e7c")
+	)
+	(pad "7" smd rect
+		(at 2.55 1 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5239966f-e3be-498c-8282-caf21ef10e12")
+	)
+	(pad "8" smd rect
+		(at 2.55 0 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f30488a3-18c7-4dd2-8ef7-0103ea67d1d0")
+	)
+	(pad "9" smd rect
+		(at 2.55 -1 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "edb1a380-32c6-44de-bb6a-f8ed16c01bc3")
+	)
+	(pad "10" smd rect
+		(at 2.55 -2 180)
+		(size 1.1 0.51)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "21eab2e0-081e-4c8c-b68d-68342224fa15")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SSOP-10_3.9x4.9mm_P1.00mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
